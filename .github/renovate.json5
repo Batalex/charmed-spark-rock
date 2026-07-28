@@ -54,6 +54,12 @@
   ],
   packageRules: [
     {
+      description: "Combine all rockcraft.yaml dependencies into a single PR",
+      matchFileNames: ["**/rockcraft.yaml"],
+      groupName: "rockcraft dependencies",
+      groupSlug: "rockcraft-deps"
+    },
+    {
       // Disallow major updates for jmx_prometheus_javaagent
       matchDepNames: ["io.prometheus.jmx:jmx_prometheus_javaagent"],
       matchUpdateTypes: ["major"],
