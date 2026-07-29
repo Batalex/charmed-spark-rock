@@ -6,6 +6,7 @@
   ignoreDeps: ["ubuntu"],
   baseBranchPatterns: ["/^3\\..*\\/edge$/"],
   enabledManagers: ["github-actions", "custom.regex"],
+  commitMessagePrefix: "[RENOVATE] ",
   lockFileMaintenance: { enabled: false },
   customManagers: [
     {
